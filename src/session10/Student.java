@@ -10,8 +10,8 @@ public class Student {
     private int grade;
     private float averageGrade;
 
-    private int sumaGrades = 0;
-    private int numberOfGrades = 0;
+    private float sumaGrades = 0;
+    private float numberOfGrades = 0;
 
     public Student(String name, int id){
         this.name = name;
