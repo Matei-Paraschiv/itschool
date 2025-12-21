@@ -40,7 +40,6 @@ public class Student {
                 " | Grades Average: " + this.averageGrade);
     }
 }
-
 class MainStudent{
     public static void main(String[] args) {
         ArrayList <Student> gradebook = new ArrayList<>();
